@@ -1,4 +1,4 @@
-Pronouns Bot Help
+Pronouns Bot Quick Start
 ==========================
 
 *[Invite me to your server!](https://wlf.is/pronouns/invite)*
