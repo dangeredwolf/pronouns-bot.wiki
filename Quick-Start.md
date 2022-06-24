@@ -11,15 +11,17 @@ Built on Cloudflare Workers, it's designed to be fast and stable as hell. It's b
 
 ## For servers without pronoun roles
 
-### Using `/create_default_roles`
+### Get going fast with `/create_default_roles`
 
-If your server doesn't have pronoun roles yet, you can simply run `/create_default_roles` and it'll create the roles for you!
+If your server doesn't have pronoun roles yet, you can simply run `/create_default_roles` and it'll automatically create a standard role configuration for pronouns in English!
 
 ![using /create_default_roles to create default roles](https://cdn.discordapp.com/attachments/165560751363325952/989749905738322020/unknown.png)
 
 ### Using `/create_role`
 
 You can add your own pronouns using `/create_role`, in case you want to support neo-pronouns, or you're setting up Pronouns for a language other than English. 
+
+Using an option, you can configure "special" pronouns which are displayed differently from the others. In the default configuration, we use this to display *Any Pronouns* and *Pronouns: Ask* separately from the others.
 
 ![Using /create_role command](https://cdn.discordapp.com/attachments/165560751363325952/989751658336628746/unknown.png)
 
