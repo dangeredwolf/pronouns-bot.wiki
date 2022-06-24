@@ -7,7 +7,7 @@ Pronouns is a bot by `dangered wolf#3621` that lets you easily create prompts to
 
 Built on Cloudflare Workers, it's designed to be fast and stable as hell. It's built using Interactions and is inspired by Discord's own Pronoun Picker bot, but unlike that bot, Pronouns is designed to accommodate your existing pronoun roles, and also makes a great addition to servers that don't have pronoun roles.
 
-# Quick setup
+# Set up roles
 
 ## For servers without pronoun roles
 
