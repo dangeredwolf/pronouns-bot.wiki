@@ -29,9 +29,9 @@ Map all of your pronouns to your server using `/set_role` on each pronoun you al
 
 ![The /set_role command in action](https://cdn.discordapp.com/attachments/165560751363325952/987944917789712405/setroleused.png)
 
-### Using `/create_roles`
+### Using `/create_default_roles`
 
-If you're missing any of the extra pronouns supported by the bot, you can simply run `/create_roles` to generate fresh roles.
+If you're missing any of the extra pronouns supported by the bot, you can simply run `/create_default_roles` to generate fresh roles.
 
 ![Using /create_roles to create extra pronouns](https://cdn.discordapp.com/attachments/165560751363325952/987946933064708106/unknown.png)
 
